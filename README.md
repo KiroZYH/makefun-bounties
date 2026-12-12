@@ -25,5 +25,5 @@ Archive copy of the make.fun bounty projects, brought over from separate source 
 - Three payload files are stored as Base64 companions because they are not valid UTF-8. Restore them with:
   - `base64 -d rubiks-cube-solver-20261206/p.base64 > rubiks-cube-solver-20261206/p`
   - `base64 -d nonogram-solver-500/b.base64 > nonogram-solver-500/b`
-  - `base64 -d tiny-checkers-4k/main.py.base64 > tiny-checkers-4k/main.py`
+  - `cat tiny-checkers-4k/main.py.1.b64 tiny-checkers-4k/main.py.2.b64 tiny-checkers-4k/main.py.3.b64 | base64 -d > tiny-checkers-4k/main.py`
 - `btc-24h-scalp-bot/vendor/makefun-bars.ts` links to the shared copy under `zyhmakefun1/vendor/`.
